@@ -1,0 +1,19 @@
+# STM32CubeIDE / Keil / MDK
+Debug/
+Release/
+MDK-ARM/
+STM32CubeIDE/
+
+# Build files
+Build/
+*.o
+*.elf
+*.bin
+*.map
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
